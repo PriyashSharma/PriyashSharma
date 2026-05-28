@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hey, I'm Priyash Sharma 👋
 
-<!--
-**PriyashSharma/PriyashSharma** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Frontend Engineer with 5+ years building high-performance, 
+scalable web applications.
 
-Here are some ideas to get you started:
+## 🔧 Tech Stack
+React 18 · TypeScript · Microfrontends · TanStack Query · 
+Zustand · Node.js · MongoDB · PostgreSQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 What I Do
+- Architect microfrontend systems using Module Federation
+- Build real-time dashboards handling 10k+ live data nodes
+- Optimize frontend performance — 30%+ latency reductions in production
+- End-to-end ownership from system design through delivery
+
+## 📌 Currently
+- 🏢 Senior Frontend Engineer @ HashStudioz Technologies
+- 🎯 Targeting Senior Frontend roles at product companies
+- 📚 Deepening DSA, System Design & React internals
+
+## 📫 Reach Me
+[LinkedIn](https://linkedin.com/in/priyash-sharma-) · 
+priyash.sharma.bly@gmail.com
